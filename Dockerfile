@@ -12,4 +12,6 @@ EXPOSE 5000
 CMD ["bun", "dev", "index.ts"]
 
 # create the image using docker terminal  for this project
-# docker build -t phase-1-backend . inside and your path
+# docker build -t phase-1-backend .
+# docker run -p 80:5000 phase-1-backend 
+# curl http://localhost/deploy
