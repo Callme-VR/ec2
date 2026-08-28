@@ -3,7 +3,7 @@ import express from "express";
 import dotenv from "dotenv"
 dotenv.config();
 const app = express();
-const PORT = process.env.PORT || 4500
+const PORT = 5000
 
 app.get("/", (req, res) => {
   res.send("All good from Ec2 server");
