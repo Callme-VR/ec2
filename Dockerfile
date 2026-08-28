@@ -7,8 +7,6 @@ RUN bun install --frozen-lockfile
 
 COPY . .
 
-EXPOSE 5000
-
 CMD ["bun", "dev", "index.ts"]
 
 # create the image using docker terminal  for this project
